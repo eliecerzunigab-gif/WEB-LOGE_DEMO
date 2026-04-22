@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santo Bucalemu - Alojamiento para Relajo y Desconexión</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+    <!-- Header y Navegación -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <h1>Santo <span>Bucalemu</span></h1>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#cabanas">Cabañas</a></li>
+                    <li><a href="#alrededores">Alrededores</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <a href="https://wa.me/569XXXXXXXXX?text=Hola%20Santo%20Bucalemu,%20me%20interesa%20reservar" class="btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Reservar
+                    </a>
+                    <button class="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">Tu Refugio de <span>Paz y Naturaleza</span></h2>
+                <p class="hero-subtitle">Descubre el lugar perfecto para desconectar de la ciudad y reconectar con lo esencial</p>
+                <div class="hero-buttons">
+                    <a href="#galeria" class="btn-primary">Ver Galería</a>
+                    <a href="#contacto" class="btn-secondary">Reservar Ahora</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Sección de Introducción -->
+    <section class="intro">
+        <div class="container">
+            <div class="intro-content">
+                <h2 class="section-title">Bienvenido a Santo Bucalemu</h2>
+                <p class="section-subtitle">Un oasis de tranquilidad donde el estrés desaparece y la naturaleza te abraza</p>
+                <div class="intro-grid">
+                    <div class="intro-card">
+                        <div class="intro-icon">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <h3>Naturaleza Viva</h3>
+                        <p>Rodeado de bosques nativos y aire puro, ideal para recargar energías.</p>
+                    </div>
+                    <div class="intro-card">
+                        <div class="intro-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Cabañas Acogedoras</h3>
+                        <p>Alojamientos cómodos y equipados con todo lo necesario para tu descanso.</p>
+                    </div>
+                    <div class="intro-card">
+                        <div class="intro-icon">
+                            <i class="fas fa-umbrella-beach"></i>
+                        </div>
+                        <h3>Desconexión Total</h3>
+                        <p>Lejos del ruido de la ciudad, perfecto para relajarse y disfrutar del silencio.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de Imágenes -->
+    <section class="gallery" id="galeria">
+        <div class="container">
+            <h2 class="section-title">Nuestro Recinto</h2>
+            <p class="section-subtitle">Descubre la belleza y tranquilidad de Santo Bucalemu</p>
+            
+            <div class="gallery-grid">
+                <!-- Las imágenes se cargarán dinámicamente con JavaScript -->
+            </div>
+            
+            <div class="gallery-controls">
+                <button class="btn-primary" id="loadMore">Ver Más Imágenes</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para imagen ampliada -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modalImage" src="" alt="">
+            <div class="modal-nav">
+                <button id="prevImage"><i class="fas fa-chevron-left"></i></button>
+                <button id="nextImage"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sección de Cabañas -->
+    <section class="cabins" id="cabanas">
+        <div class="container">
+            <h2 class="section-title">Nuestras Cabañas</h2>
+            <p class="section-subtitle">Elige el alojamiento perfecto para tu estadía</p>
+            
+            <div class="cabins-grid">
+                <div class="cabin-card">
+                    <div class="cabin-image">
+                        <img src="Imagenes/WhatsApp Image 2026-04-21 at 18.51.33.jpeg" alt="Cabaña Familiar">
+                    </div>
+                    <div class="cabin-info">
+                        <h3>Cabaña Familiar</h3>
+                        <p>Amplia cabaña ideal para familias, con 3 dormitorios, cocina completa y terraza con vista al bosque.</p>
+                        <ul class="cabin-features">
+                            <li><i class="fas fa-users"></i> Hasta 6 personas</li>
+                            <li><i class="fas fa-bed"></i> 3 dormitorios</li>
+                            <li><i class="fas fa-bath"></i> 2 baños</li>
+                            <li><i class="fas fa-wifi"></i> WiFi incluido</li>
+                        </ul>
+                        <a href="#contacto" class="btn-cabin">Consultar Disponibilidad</a>
+                    </div>
+                </div>
+                
+                <div class="cabin-card">
+                    <div class="cabin-image">
+                        <img src="Imagenes/WhatsApp Image 2026-04-21 at 18.53.18.jpeg" alt="Cabaña Romántica">
+                    </div>
+                    <div class="cabin-info">
+                        <h3>Cabaña Romántica</h3>
+                        <p>Acogedora cabaña para parejas, con chimenea, jacuzzi privado y vista privilegiada.</p>
+                        <ul class="cabin-features">
+                            <li><i class="fas fa-users"></i> 2 personas</li>
+                            <li><i class="fas fa-bed"></i> 1 dormitorio</li>
+                            <li><i class="fas fa-hot-tub"></i> Jacuzzi privado</li>
+                            <li><i class="fas fa-fire"></i> Chimenea</li>
+                        </ul>
+                        <a href="#contacto" class="btn-cabin">Consultar Disponibilidad</a>
+                    </div>
+                </div>
+                
+                <div class="cabin-card">
+                    <div class="cabin-image">
+                        <img src="Imagenes/WhatsApp Image 2026-04-21 at 18.53.20.jpeg" alt="Cabaña Grupal">
+                    </div>
+                    <div class="cabin-info">
+                        <h3>Cabaña Grupal</h3>
+                        <p>Espaciosa cabaña para grupos, perfecta para reuniones familiares o amigos, con amplia terraza y parrilla.</p>
+                        <ul class="cabin-features">
+                            <li><i class="fas fa-users"></i> Hasta 8 personas</li>
+                            <li><i class="fas fa-bed"></i> 4 dormitorios</li>
+                            <li><i class="fas fa-utensils"></i> Parrilla incluida</li>
+                            <li><i class="fas fa-tv"></i> Sala de estar amplia</li>
+                        </ul>
+                        <a href="#contacto" class="btn-cabin">Consultar Disponibilidad</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Alrededores -->
+    <section class="surroundings" id="alrededores">
+        <div class="container">
+            <h2 class="section-title">Alrededores y Actividades</h2>
+            <p class="section-subtitle">Descubre todo lo que puedes hacer en Santo Bucalemu</p>
+            
+            <div class="surroundings-grid">
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="Imagenes/WhatsApp Image 2026-04-21 at 18.53.21.jpeg" alt="Senderismo">
+                    </div>
+                    <div class="activity-info">
+                        <h3>Senderismo</h3>
+                        <p>Rutas de trekking por bosques nativos con vistas espectaculares.</p>
+                    </div>
+                </div>
+                
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="Imagenes/WhatsApp Image 2026-04-21 at 18.53.22.jpeg" alt="Observación de Aves">
+                    </div>
+                    <div class="activity-info">
+                        <h3>Observación de Aves</h3>
+                        <p>Disfruta de la diversidad de aves en su hábitat natural.</p>
+                    </div>
+                </div>
+                
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="Imagenes/WhatsApp Image 2026-04-21 at 18.53.23.jpeg" alt="Relajación">
+                    </div>
+                    <div class="activity-info">
+                        <h3>Zonas de Relajación</h3>
+                        <p>Espacios diseñados para meditación y conexión con la naturaleza.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto y Reservas -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Reserva Tu Estadía</h2>
+            <p class="section-subtitle">Contáctanos para más información o haz tu reserva directamente</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Ubicación</h4>
+                                <p>Santo Bucalemu, Región del Maule, Chile</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>+56 9 XXXX XXXX</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@santobucalemu.cl</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="whatsapp-section">
+                        <h4>Reserva por WhatsApp</h4>
+                        <p>Haz clic para contactarnos directamente:</p>
+                        <a href="https://wa.me/569XXXXXXXXX?text=Hola%20Santo%20Bucalemu,%20me%20interesa%20reservar" class="whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Enviar Mensaje por WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Formulario de Reserva</h3>
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Nombre Completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Correo Electrónico" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Teléfono" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="cabinType" required>
+                                <option value="">Tipo de Cabaña</option>
+                                <option value="familiar">Cabaña Familiar</option>
+                                <option value="romantica">Cabaña Romántica</option>
+                                <option value="grupal">Cabaña Grupal</option>
+                            </select>
+                        </div>
+                        <div class="form-group double">
+                            <input type="date" id="checkin" placeholder="Fecha de Llegada" required>
+                            <input type="date" id="checkout" placeholder="Fecha de Salida" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Mensaje adicional o consultas" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Enviar Solicitud de Reserva</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Santo <span>Bucalemu</span></h2>
+                    <p>Tu refugio de paz y naturaleza</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                        <li><a href="#cabanas">Cabañas</a></li>
+                        <li><a href="#alrededores">Alrededores</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Santo Bucalemu. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
